@@ -1,44 +1,50 @@
-# SkillScan: AI-Powered Resume Analyzer
+# 🚀 SkillScan: AI-Powered Resume Analyzer  
 
-Welcome to **SkillScan**, an intelligent resume analysis tool powered by **LLMs** and a **fine-tuned BERT model**! Upload your resume, select a job category, and get a personalized relevance score along with smart suggestions to enhance your resume – all with the power of **Artificial Intelligence**.
-
-
-## Tech Stack
-
-- `Python`
-- `Streamlit` – for building the interactive web UI
-- `HuggingFace Transformers` – fine-tuned `distilbert-base-uncased` for category prediction
-- Model available on: https://huggingface.co/notshivain1/distilbert-base-uncased-resume-category-pred
-- `Ollama` – for lightweight, locally-run LLM inference
-- `PyPDF2`, `NLTK` – for text extraction and cleaning
-- `Torch` – for model inference
+SkillScan is an **AI-powered resume analysis tool** that helps job seekers and professionals evaluate their resumes against different job categories.  
+It uses a **fine-tuned BERT model** for category prediction and **LLM-powered feedback** to highlight missing skills, suggest improvements, and boost your chances of landing your dream job!  
 
 ---
 
-## Behind the Scenes
-
-### Fine-Tuned BERT Model
-
-Trained on a labeled resume dataset across 24 job roles:
-- HR, Engineering, Finance, Designer, Teacher, IT, Healthcare, and more.
-- Achieves high accuracy in predicting job relevance from resume content.
-
-### LLM-Powered Feedback
-
-Used a local **LLM** (via `Groq`) to:
-- Suggest missing keywords/skills
-- Identify mismatches in role alignment
-- Provide natural language resume improvement tips
+## ✨ Features  
+- 📂 **Upload Resume** – Upload your resume in PDF format.  
+- 🏷️ **Category Prediction** – Fine-tuned BERT predicts how well your resume fits a chosen job category.  
+- 📊 **Relevance Score** – Confidence score showing how closely your resume matches the selected role.  
+- 🤖 **LLM Feedback** – Smart AI feedback on missing skills, keywords, and tips for improvement.  
+- 💬 **Interactive Chat Assistant** – Ask questions about your resume and get tailored advice.  
 
 ---
+
+## 🛠️ Tech Stack  
+- **Python**  
+- **Streamlit** – Interactive web interface  
+- **HuggingFace Transformers** – Fine-tuned [`distilbert-base-uncased`](https://huggingface.co/notshivain1/distilbert-base-uncased-resume-category-pred)  
+- **Torch** – For model inference  
+- **LangChain + Groq API** – For LLM-powered resume analysis  
+- **PyPDF2**, **NLTK** – Resume text extraction and cleaning  
+- **FAISS** – Vector database for semantic search  
+
+---
+
+## 🔍 How It Works  
+
+### 1. Fine-Tuned BERT Model  
+Trained on resumes across **24 job roles** including:  
+HR, Engineering, Finance, Designer, Teacher, IT, Healthcare, Banking, Aviation, and more.  
+➡️ Outputs a **confidence score** for how relevant the resume is to the selected category.  
+
+### 2. LLM Feedback (via Groq)  
+- Identifies **missing technical skills** and **role mismatches**.  
+- Suggests **projects, keywords, or sections** to add.  
+- Provides **natural-language career tips** to strengthen your resume.  
+
+---
+
 
 ## Installation And How to run
 - First get your api keys from groq and langchain (imp)
-- git clone https://github.com/NotShivain/Resume-Analysis
 - start a virtual environment in your project
 - run pip install -r requirements.txt
 - add your api keys in .env folder
 - download the faiss index from the url: https://drive.google.com/drive/folders/1s8XjJoOKWoKe5o21421ufjgfEUAppLLa?usp=sharing
 - streamlit run App.py
  
-# Please make sure all the file paths are correctly set before running the project
